@@ -4,8 +4,6 @@ Public releases of Pwn Bridge Android APKs (test builds)
 ## Latest test build
 **pwn-bridge-1.7.4-fixed.apk** (~21 MB, modified 2026-12-16)
 
-This is the newest test APK from Google Drive.
+Source Google Drive link (private): https://drive.google.com/file/d/17hijC6-Ytb15SOVCE3AdYk0i4iWedKAN/view
 
-> Note: Large binary files are best hosted via GitHub Releases. The APK is currently available in your Google Drive. You can download it and upload it here as a release asset for public access.
-
-Repo is public so you can share builds.
+The repo is public. Large binary upload via the API tools is limited, so the APK is not yet in the repo. You can download it from Drive and upload it here (or as a Release) to make it public.
